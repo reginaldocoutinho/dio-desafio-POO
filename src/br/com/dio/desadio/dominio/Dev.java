@@ -16,7 +16,7 @@ public class Dev {
     }
 
     public void progredir(){
-        Optional<Conteudo> conteudo = this.conteudosConcluidos.stream().findFirst();
+        Optional<Conteudo> conteudo = this.conteudosInscritos.stream().findFirst();
         if(conteudo.isPresent()){
             this.conteudosConcluidos.add(conteudo.get());
             this.conteudosInscritos.remove(conteudo.get());
@@ -39,11 +39,11 @@ public class Dev {
         this.nome = nome;
     }
 
-    public Set<Conteudo> getConteudos() {
+    public Set<Conteudo> getConteudosInscritos() {
         return conteudosInscritos;
     }
 
-    public void setConteudos(Set<Conteudo> conteudos) {
+    public void setConteudosInscritos(Set<Conteudo> conteudos) {
         this.conteudosInscritos = conteudos;
     }
 
